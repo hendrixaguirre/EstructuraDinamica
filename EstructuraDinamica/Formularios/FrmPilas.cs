@@ -64,5 +64,6 @@ namespace EstructuraDinamica.Formularios
             {
                 MessageBox.Show("Estimado usuario, no se puede mostrar el último elemento porque la pila está vacía", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
+        }
     }
 }
