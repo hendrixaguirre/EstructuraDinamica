@@ -55,14 +55,21 @@ namespace EstructuraDinamica.Formularios
 
         private void btnLastElement_Click(object sender, EventArgs e)
         {
+            //try
+            //{
+               // int ultimo = pila.Peek();
+               // lblPila.Text = $"El último elemento es: {ultimo}";
+            //}
+            //catch (InvalidOperationException)
+            //{
+              //  MessageBox.Show("Estimado usuario, no se puede mostrar el último elemento /porque la pila está vacía", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+           // }
             try
             {
-                pila.Peek();
-                lblPila.Text = MostrarElementos();
-            }
-            catch (InvalidOperationException)
+                MessageBox.Show($"{pila.Peek()}", "Último elemento ingresado", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }catch(InvalidOperationException)
             {
-                MessageBox.Show("Estimado usuario, no se puede mostrar el último elemento porque la pila está vacía", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Pila vacía", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }

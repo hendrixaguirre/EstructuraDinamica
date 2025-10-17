@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.btnPilas = new System.Windows.Forms.Button();
+            this.btnPila2 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnPilas
@@ -41,11 +42,22 @@
             this.btnPilas.UseVisualStyleBackColor = true;
             this.btnPilas.Click += new System.EventHandler(this.btnPilas_Click);
             // 
+            // btnPila2
+            // 
+            this.btnPila2.Location = new System.Drawing.Point(38, 114);
+            this.btnPila2.Name = "btnPila2";
+            this.btnPila2.Size = new System.Drawing.Size(109, 122);
+            this.btnPila2.TabIndex = 1;
+            this.btnPila2.Text = "pila2";
+            this.btnPila2.UseVisualStyleBackColor = true;
+            this.btnPila2.Click += new System.EventHandler(this.btnPila2_Click);
+            // 
             // FrmInicio
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(431, 450);
+            this.Controls.Add(this.btnPila2);
             this.Controls.Add(this.btnPilas);
             this.MaximizeBox = false;
             this.Name = "FrmInicio";
@@ -58,6 +70,7 @@
         #endregion
 
         private System.Windows.Forms.Button btnPilas;
+        private System.Windows.Forms.Button btnPila2;
     }
 }
 

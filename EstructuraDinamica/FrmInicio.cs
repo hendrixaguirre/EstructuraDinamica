@@ -22,5 +22,10 @@ namespace EstructuraDinamica
         {
             new FrmPilas().Show();
         }
+
+        private void btnPila2_Click(object sender, EventArgs e)
+        {
+            new FrmPila2().Show();
+        }
     }
 }
